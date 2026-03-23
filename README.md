@@ -1,2 +1,2 @@
 # Checked_Properties
- #it tells about checked properties......✔️✔️
+ #it tells about checked properties....✔️✔️
